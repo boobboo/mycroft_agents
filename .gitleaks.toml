@@ -1,0 +1,18 @@
+title = "Mycroft Riverdale — Gitleaks config"
+
+[allowlist]
+description = "Known safe patterns"
+paths = [
+  '''.*test.*''',
+  '''.*example.*''',
+]
+regexes = [
+  '''example\.com''',
+  '''localhost''',
+  '''riverdale\.me\.uk''',
+  '''YOUR_NUMERIC_TELEGRAM_ID''',
+  '''YOUR_GROUP_CHAT_ID''',
+  '''AGENT_HOST_IP''',
+  '''sk-ant-FAKE''',
+  '''not-needed''',
+]
