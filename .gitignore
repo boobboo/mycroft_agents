@@ -25,3 +25,7 @@ Thumbs.db
 
 # detect-secrets baseline (contains filenames but not secrets — safe to commit)
 # .secrets.baseline is intentionally NOT ignored
+
+# Local-only reference files
+SOUL-REFERENCE.md
+TOOLS-REFERENCE.md
