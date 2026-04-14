@@ -29,3 +29,8 @@ Thumbs.db
 # Local-only reference files
 SOUL-REFERENCE.md
 TOOLS-REFERENCE.md
+
+# Real config — local only
+SOUL.md
+USER.md
+TOOLS.md
